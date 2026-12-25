@@ -1,9 +1,12 @@
+
 [build-system]
 requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
+
 [project]
 name = "autograd-engine"
 version = "0.1.0"
 dependencies = ["numpy"]
+
 [tool.setuptools]
-packages = ["autograd-engine"]
+packages = ["autograd_engine"]
